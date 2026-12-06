@@ -1,7 +1,7 @@
 {
- "key": "9852e0bb",
+ "key": "f613772",
  "stars": 0,
- "contributions": 2709,
+ "contributions": 2711,
  "repos": 2,
  "followers": 5,
  "languages": [
@@ -11,43 +11,6 @@
   ]
  ],
  "days": [
-  [
-   {
-    "c": 7,
-    "day": 15,
-    "today": false
-   },
-   {
-    "c": 9,
-    "day": 16,
-    "today": false
-   },
-   {
-    "c": 7,
-    "day": 17,
-    "today": false
-   },
-   {
-    "c": 4,
-    "day": 18,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 19,
-    "today": false
-   },
-   {
-    "c": 17,
-    "day": 20,
-    "today": false
-   },
-   {
-    "c": 24,
-    "day": 21,
-    "today": false
-   }
-  ],
   [
    {
     "c": 41,
@@ -117,14 +80,27 @@
     "today": false
    },
    {
-    "c": 11,
+    "c": 12,
     "day": 5,
-    "today": true
+    "today": false
    }
+  ],
+  [
+   {
+    "c": 1,
+    "day": 6,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
   ]
  ],
  "streak": {
-  "current": 16,
+  "current": 17,
   "longest": 38
  },
  "pins": [],
