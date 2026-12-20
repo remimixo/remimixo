@@ -2,7 +2,7 @@
   "version": 1,
   "login": "remimixo",
   "seed": "#828EB8",
-  "seedFromAvatar": true,
+  "seedFromAvatar": false,
   "scheme": "tonalSpot",
   "motion": true,
   "iconFill": true,
@@ -17,10 +17,13 @@
     "wave",
     "buttons"
   ],
-  "hidden": [],
+  "hidden": [
+    "socials",
+    "stack"
+  ],
   "hero": {
     "greeting": "Hi, I'm",
-    "name": "",
+    "name": "Remi Mixo",
     "subtitle": "I build interfaces and small useful tools.",
     "typing": true,
     "avatarShape": "cookie12",
@@ -40,11 +43,7 @@
     "items": [
       {
         "icon": "person",
-        "label": "Developer and silly furry"
-      },
-      {
-        "icon": "code",
-        "label": "Mostly Bash"
+        "label": "Silly furry and systems engineer"
       },
       {
         "icon": "palette",
@@ -59,16 +58,16 @@
         "title": "Main",
         "items": [
           {
+            "icon": "brand:typescript",
+            "label": "TypeScript"
+          },
+          {
+            "icon": "brand:react",
+            "label": "React"
+          },
+          {
             "icon": "brand:python",
             "label": "Python"
-          },
-          {
-            "icon": "brand:gnubash",
-            "label": "Bash"
-          },
-          {
-            "icon": "brand:archlinux",
-            "label": "Arch Linux"
           }
         ]
       },
@@ -78,6 +77,10 @@
           {
             "icon": "brand:git",
             "label": "Git"
+          },
+          {
+            "icon": "brand:figma",
+            "label": "Figma"
           },
           {
             "icon": "brand:githubactions",
@@ -135,7 +138,7 @@
       {
         "icon": "language",
         "label": "My website",
-        "url": "https://kibaos.com",
+        "url": "https://example.com",
         "style": "filled"
       },
       {
