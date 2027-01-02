@@ -1,13 +1,21 @@
 {
- "key": "76c178de",
+ "key": "e6a73f63",
  "stars": 0,
- "contributions": 3084,
- "repos": 2,
+ "contributions": 3091,
+ "repos": 3,
  "followers": 5,
  "languages": [
   [
+   "C++",
+   17887
+  ],
+  [
    "HTML",
    9424
+  ],
+  [
+   "Assembly",
+   2673
   ]
  ],
  "days": [
@@ -117,7 +125,7 @@
     "today": false
    },
    {
-    "c": 2,
+    "c": 9,
     "day": 2,
     "today": true
    }
@@ -129,6 +137,15 @@
  },
  "pins": [],
  "all": [
+  {
+   "name": "AuroraOS",
+   "url": "https://github.com/remimixo/AuroraOS",
+   "text": ":3",
+   "fork": false,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
   {
    "name": "fastfetch",
    "url": "https://github.com/remimixo/fastfetch",
